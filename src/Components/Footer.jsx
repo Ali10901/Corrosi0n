@@ -1,4 +1,4 @@
-import Contact from "./SideComponents/contact";
+import Contact from "./SideComponents/Contact";
 import FooterLinks from "./SideComponents/FooterLinks";
 import Mainbtn from "./SideComponents/Mainbtn";
 import FooterBG from './assets/FooterBG.png'

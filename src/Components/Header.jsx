@@ -1,4 +1,4 @@
-import Contact from "./SideComponents/contact"
+import Contact from "./SideComponents/Contact"
 export default function Header(){
     return(
         <header>

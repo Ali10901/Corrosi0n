@@ -1,4 +1,4 @@
-import Contact from "../SideComponents/contact"
+import Contact from "../SideComponents/Contact"
 import Mainbtn from "../SideComponents/Mainbtn"
 import SliderImage from '../assets/slider image.png'
 export default function Slider(){

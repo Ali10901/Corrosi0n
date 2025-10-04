@@ -1,6 +1,6 @@
 import Background from "../assets/Background.png"
 import AboutUsGoals from "../SideComponents/AboutUsGoals"
-import Contact from "../SideComponents/contact"
+import Contact from "../SideComponents/Contact"
 import Machines from "../SideComponents/Machines"
 import MachinesItems from "../SideComponents/MachinesItem"
 import Titles from "../SideComponents/Titles"
